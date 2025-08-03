@@ -1,3 +1,5 @@
+*** Much of the writing on this page was generated using Claude Code and used for educational purposes. (August, 2025)" 
+
 # Classification Model Report
 
 ## Email Spam Classification with Naive Bayes
